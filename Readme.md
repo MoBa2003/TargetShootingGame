@@ -183,6 +183,14 @@ README.md
 
 ---
 
+# 📥 Download Build (Windows)
+
+You can download the playable build of the game from the link below:
+
+👉 **[Download From Google Drive](https://drive.google.com/file/d/1rtkMa3hfCd97H52rHo9XQfjAoZpVrjS5/view?usp=sharing)**
+
+---
+
 # ❤️ Author
 Mohammad SharafBayani
 
